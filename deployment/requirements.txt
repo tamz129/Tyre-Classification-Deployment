@@ -1,0 +1,8 @@
+streamlit
+tensorflow-cpu==2.21.0
+pillow
+numpy
+pandas
+seaborn
+matplotlib
+gdown>=4.7.1
